@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Design My 3D Home</title>
+<meta name="claude:search" content="Website of Design My 3D Home, a service that turns a 2D house plan into a 3D home. The whole page is one 3D world: a blueprint stands up into a furnished duplex, you walk inside, change colours and elevation, see it on an Indian street, open three sample homes, and compare prices. Has a WhatsApp enquiry form and an English to Telugu switch. Also called a 3D floor plan or house elevation landing page.">
+<meta name="description" content="Send your 2D plan. Walk through your home in 3D, change it, then build.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1d3fd8">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Design My 3D Home">
+<meta property="og:title" content="See your home before you build it">
+<meta property="og:description" content="Send your 2D plan. Walk through your home in 3D, change it, then build.">
+<meta property="og:url" content="https://indomitablespiritinc-theatomicmind.github.io/design-my-3d-home/">
+<meta property="og:image" content="https://indomitablespiritinc-theatomicmind.github.io/design-my-3d-home/img/share.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A 2D floor plan on the left becoming a finished 3D home on the right">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://indomitablespiritinc-theatomicmind.github.io/design-my-3d-home/img/share.jpg">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Telugu:wdth,wght@75..125,100..800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mark" viewBox="0 0 100 87.22"><path class="d" d="M32.40 40.26L0.00 61.75L0.00 32.94L32.40 11.44z"/><path class="e" d="M32.40 11.44L0.00 32.94L16.90 21.50L49.30 0.00z"/><path class="a" d="M66.20 52.99L33.80 74.49L67.60 87.22L100.00 65.73z"/><path class="b" d="M66.20 52.99L33.80 74.49L33.80 45.67L66.20 24.18z"/><path class="c" d="M66.20 24.18L33.80 45.67L16.90 21.50L49.30 0.00z"/></symbol></svg>
+
+<div id="bg" aria-hidden="true"></div>
+<div id="back">
+<h1 class="bk " data-b="hero" data-t="h1">See your home<br>before you build it.</h1>
+<p class="bk huge" data-b="cost0" data-t="c0">₹0</p>
+<p class="bk huge" data-b="cost1" data-t="c1g">Dig again</p>
+<p class="bk huge" data-b="cost2" data-t="c2g">Break again</p>
+<p class="bk huge" data-b="cost3" data-t="c3g">Lakhs</p>
+<h3 class="bk name" data-b="h-duplex" data-t="hn1">Vihaan Villa</h3>
+<h3 class="bk name" data-b="h-single" data-t="hn2">Lakshmi Nivasam</h3>
+<h3 class="bk name" data-b="h-court" data-t="hn3">Manduva Illu</h3>
+<h2 class="bk mid" data-b="elev" data-t="s6">Choose the elevation.</h2>
+<h2 class="bk mid" data-b="how" data-t="w">Your home gets its own web page.</h2>
+<p class="bk huge" data-b="price0" data-t="a0">₹9,999</p>
+<p class="bk huge" data-b="price1" data-t="a1">₹19,999</p>
+<p class="bk huge" data-b="price2" data-t="a2">₹79,999</p>
+<p class="bk mid" data-b="foot" data-t="word">Design My 3D Home</p>
+</div>
+<canvas id="gl" aria-hidden="true"></canvas><div id="veil"></div>
+
+<header id="nav">
+  <a class="logo" href="#top" aria-label="Design My 3D Home"><svg><use href="#mark"/></svg><span>Design My<br>3D Home</span></a>
+  <nav><a href="#homes" data-t="nav1">Sample homes</a><a href="#price" data-t="nav2">Pricing</a></nav>
+  <button id="lang" lang="te" aria-label="Switch to Telugu">తెలుగు</button>
+  <a class="btn" href="#contact" data-t="nav3">Send your plan</a>
+</header>
+
+<main>
+<section id="top" class="step" data-s="hero"><div class="dock base">
+  <div class="reel" role="group" aria-label="Plan to home animation"><button data-at="1.5"><i></i><span data-t="r1">2D plan</span></button><button data-at="4.3"><i></i><span data-t="r2">Walls</span></button><button data-at="6"><i></i><span data-t="r3">Rooms</span></button><button data-at="10.3"><i></i><span data-t="r4">Your home</span></button><button id="play" aria-label="Pause animation"><svg viewBox="0 0 20 20"><path class="pa" d="M5 3h4v14H5zM11 3h4v14h-4z"/><path class="pl" d="M5 3l12 7-12 7z"/></svg></button></div>
+  <a class="btn big wa" href="https://wa.me/918125259053" target="_blank" rel="noopener" data-t="cta">Send your plan on WhatsApp</a>
+</div></section>
+
+<section class="step" data-s="plan"><h2 class="sr" data-t="s1">This is what<br>you approve today.</h2></section>
+<section class="step" data-s="rise"><h2 class="sr" data-t="s2">We make it<br>stand up.</h2></section>
+<section class="step" data-s="rooms"><h2 class="sr" data-t="s3">See every room<br>furnished.</h2></section>
+<section class="step" data-s="walk"><h2 class="sr" data-t="s4">Walk in through<br>the front door.</h2></section>
+<section class="step" data-s="inside"><h2 class="sr" data-t="s5">Change it until<br>it feels right.</h2><div class="dock bar"><div class="grp"><span data-t="lw">Wall</span><div class="sw" id="wall"></div></div><div class="grp"><span data-t="lf">Floor</span><div class="seg" id="floor"><button data-v="marble" aria-pressed="true" data-t="f1">Marble</button><button data-v="wood" aria-pressed="false" data-t="f2">Wood</button><button data-v="oxide" aria-pressed="false" data-t="f3">Red oxide</button></div></div></div></section>
+<section class="step" data-s="elev"><div class="dock bar"><div class="grp"><span data-t="le">Elevation</span><div class="seg" id="style"><button data-v="modern" aria-pressed="true" data-t="e1">Modern</button><button data-v="classic" aria-pressed="false" data-t="e2">Traditional</button><button data-v="stone" aria-pressed="false" data-t="e3">Stone</button></div></div><div class="grp"><span data-t="lo">Colour</span><div class="sw" id="out"></div></div></div></section>
+<section class="step" data-s="street"><h2 class="sr" data-t="s7">See it on<br>your own street.</h2><div class="dock bar"><div class="grp"><span data-t="lt">Time</span><div class="seg" id="time"><button data-v="0" aria-pressed="true" data-t="t1">Morning</button><button data-v="1" aria-pressed="false" data-t="t2">Evening</button></div></div></div></section>
+
+<section class="step" data-s="cost" id=cost><div class="dock base col"><h2 data-t="c">What does moving one wall cost?</h2><ol class="line"><li><i></i><b data-t="c1">On the plan</b><span data-t="c1p">Drag it on the screen</span></li><li><i></i><b data-t="c2">At the foundation</b><span data-t="c2p">Dig and pour once more</span></li><li><i></i><b data-t="c3">After the walls</b><span data-t="c3p">Break and build once more</span></li><li><i></i><b data-t="c4">After finishing</b><span data-t="c4p">Wiring, tiles and paint too</span></li></ol></div></section>
+
+<section class="step" data-s="h-duplex" id=homes><div class="dock base row"><p class="big" data-t="hf1">Duplex, 3 elevations</p><a class="btn big" href="#vihaan-villa" data-t="open">Open this home</a></div></section>
+<section class="step" data-s="h-single"><div class="dock base row"><p class="big" data-t="hf2">Ground floor, 2 bedrooms</p><a class="btn big" href="#lakshmi-nivasam" data-t="open">Open this home</a></div></section>
+<section class="step" data-s="h-court"><div class="dock base row"><p class="big" data-t="hf3">Courtyard home, one floor</p><a class="btn big" href="#manduva-illu" data-t="open">Open this home</a></div></section>
+
+<section class="step" data-s="how" id=how><ol class="dock side"><li><b data-t="w1">You send the plan</b><span data-t="w1p">A photo or PDF on WhatsApp</span></li><li><b data-t="w2">We build it in 3D</b><span data-t="w2p">Rooms, elevation, your street</span></li><li><b data-t="w3">You change it</b><span data-t="w3p">Colours, interiors, elevation</span></li><li><b data-t="w4">Your builder gets it</b><span data-t="w4p">Download the final plan, then start</span></li></ol></section>
+
+<section class="step" data-s="price" id=price><div class="dock base plans"><h2 class="sr" data-t="p">Pricing</h2><article><button data-i="0"><b data-t="p1">Single floor</b><em>₹9,999</em></button><p data-t="p1p">3D home, walk-through, colours and flooring, 2 elevations</p><a class="btn wa" data-plan="Single floor" href="https://wa.me/918125259053" target="_blank" rel="noopener" data-t="pb">Start on WhatsApp</a></article><article><button data-i="1"><b data-t="p2">Duplex</b><em>₹19,999</em></button><p data-t="p2p">Both floors, inside and outside, 3 elevations, your street</p><a class="btn wa" data-plan="Duplex" href="https://wa.me/918125259053" target="_blank" rel="noopener" data-t="pb">Start on WhatsApp</a></article><article><button data-i="2"><b data-t="p3">Builder pack, 5 homes</b><em>₹79,999</em></button><p data-t="p3p">A separate page for every client, with your company name</p><a class="btn wa" data-plan="Builder pack, 5 homes" href="https://wa.me/918125259053" target="_blank" rel="noopener" data-t="pb">Start on WhatsApp</a></article></div></section>
+
+<section class="step" data-s="contact" id=contact><div class="dock side form"><h2 data-t="k">Show us your plan.</h2><form id="form" novalidate>
+<label for="fn"><span data-t="k1">Your name</span><input id="fn" name="name" autocomplete="name" maxlength="40"></label>
+<label for="ft"><span data-t="k2">Town or village</span><input id="ft" name="town" autocomplete="address-level2"></label>
+<label for="fh"><span data-t="k3">Building</span><select id="fh"><option value="Single floor home" data-t="o1">Single floor home</option><option value="Duplex home" data-t="o2">Duplex home</option><option value="Homes for my clients" data-t="o3">Homes for my clients</option></select></label>
+<label for="fm"><span data-t="k4">Notes (optional)</span><input id="fm" name="notes"></label>
+</form><p id="err" role="alert"></p><div class="acts"><a id="send" class="btn big" href="https://wa.me/918125259053" target="_blank" rel="noopener" data-t="k5">Open WhatsApp</a><a class="num wa" href="https://wa.me/918125259053" target="_blank" rel="noopener">81252 59053</a></div><p class="fine" data-t="kp">Your message will be ready. Attach your plan there and send.</p></div></section>
+
+<section class="step" data-s="foot"><div class="dock base row"><p class="big" data-t="ftx">See it. Change it. Then build it.</p><a href="#top" data-t="up">Back to the top</a></div></section>
+
+</main>
+
+<div id="client" hidden>
+  <div class="ctop"><a href="#homes" id="cback" data-t="cb">All homes</a><p data-t="cs">Sample client page</p></div>
+  <div class="cdock">
+    <div class="copt" data-c="plan"><button class="btn" id="save" data-t="sv">Save the plan</button></div>
+    <div class="copt" data-c="home"><button class="btn" id="again" data-t="ag">Build it again</button></div>
+    <div class="copt bar" data-c="inside"><div class="grp"><div class="seg" id="croom"></div></div><div class="grp"><span data-t="lw">Wall</span><div class="sw" id="cwall"></div></div><div class="grp"><span data-t="lf">Floor</span><div class="seg" id="cfloor"><button data-v="marble" aria-pressed="true" data-t="f1">Marble</button><button data-v="wood" aria-pressed="false" data-t="f2">Wood</button><button data-v="oxide" aria-pressed="false" data-t="f3">Red oxide</button></div></div></div>
+    <div class="copt bar" data-c="outside"><div class="grp"><span data-t="le">Elevation</span><div class="seg" id="cstyle"></div></div><div class="grp"><span data-t="lo">Colour</span><div class="sw" id="cout"></div></div></div>
+    <div class="copt bar" data-c="street"><div class="grp"><span data-t="lt">Time</span><div class="seg" id="ctime"><button data-v="0" aria-pressed="true" data-t="t1">Morning</button><button data-v="1" aria-pressed="false" data-t="t2">Evening</button></div></div></div>
+    <div class="tabs" role="group" aria-label="Views"><button data-c="plan" data-t="r1">2D plan</button><button data-c="home" data-t="v2">3D home</button><button data-c="inside" data-t="v3">Inside</button><button data-c="outside" data-t="v4">Outside</button><button data-c="street" data-t="v5">Street</button></div>
+  </div>
+</div>
+
+<script src="three.min.js"></script>
+<script src="scene.js"></script>
+<script src="app.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

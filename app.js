@@ -80,7 +80,7 @@ const WORDS = [
   ['inside', 's5', { color: '#ffffff', on: 'left', at: [-4.37, 2.12, 4.02], w: 2.65, maxH: .95 }, {}],
   ['street', 's7', { color: '#ffffff', on: 'ground', at: [-4.6, .02, 9.7], w: 7.4, maxH: 5, stretch: 1.3 }, { at: [-1.5, .02, 9.9], w: 5.4 }]
 ];
-function words() { if (H) H.setLabels(WORDS.map(([id, k, d, m]) => ({ id, lines: tr(k).split('|'), te: lang === 'te', ...d, ...(tall() ? m : {}), ...(lang === 'te' ? tall() ? id === 'walk' ? { stretch: 1.15 } : {} : { maxH: d.maxH * .82 } : {}) }))); }
+function words() { if (H) H.setLabels(WORDS.map(([id, k, d, m]) => ({ id, lines: tr(k).split('|'), te: lang === 'te', ...d, ...(tall() ? m : {}), ...(lang === 'te' ? tall() ? id === 'walk' ? { stretch: 1.15, w: 3.1, at: [-1.3, .02, 8.3] } : {} : { maxH: d.maxH * .82 } : {}) }))); }
 
 const HT = 17;
 function hero(t) { // one loop: plan, walls, rooms, roof, colour, rest, back to plan
